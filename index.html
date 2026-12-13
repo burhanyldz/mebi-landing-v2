@@ -20,6 +20,7 @@
   <link rel="stylesheet" href="landing-v2/styles/shared/login-dropdown.css?v=20261125-login-dropdown-v5">
   <link rel="stylesheet" href="landing-v2/styles/shared/scroll-to-top.css">
   <link rel="stylesheet" href="landing-v2/styles/landing/hero.css?v=20261115-mobile-top-left-v1">
+  <link rel="stylesheet" href="landing-v2/styles/landing/presence-counter.css?v=20261213-particle-surface-v12">
   <link rel="stylesheet" href="landing-v2/styles/landing/about.css?v=20261024-no-card-hover">
   <link rel="stylesheet" href="landing-v2/styles/landing/resources.css?v=20261113-touch-scroll-v1">
   <link rel="stylesheet" href="landing-v2/styles/landing/statistics.css">
@@ -33,7 +34,7 @@
   <link rel="stylesheet" href="landing-v2/styles/landing/accessibility.css">
   <link rel="stylesheet" href="landing-v2/styles/landing/discover-modal.css">
   <link rel="icon" type="image/x-icon" href="landing-v2/images/favicon.ico">
-  <script src="landing-v2/global.js?v=20261213-accessibility" defer></script>
+  <script src="landing-v2/global.js?v=20261213-particle-surface-v13" defer></script>
 </head>
 
 <body oncontextmenu="return false;">
@@ -144,6 +145,24 @@
             </a>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+  <section id="active-users" class="presence-section" aria-labelledby="presence-title">
+    <div class="container">
+      <div class="section-header presence-header">
+        <div class="tag">MEBİ Topluluğu</div>
+        <h2 id="presence-title" class="section-title">Birlikte <span class="text-gradient-emphasis">öğreniyoruz</span>
+        </h2>
+        <p class="section-description presence-description">Dünya’nın dört bir yanından binlerce kişi, MEBİ’de aynı
+          öğrenme yolculuğunu paylaşıyor.</p>
+      </div>
+    </div>
+    <div class="presence-field-wrap">
+      <canvas class="presence-field" data-presence-field aria-hidden="true"></canvas>
+      <div class="presence-counter" role="group" aria-label="Örnek aktif kişi sayısı">
+        <span class="presence-count" data-presence-count>400.000</span>
+        <span class="presence-status">Aktif kişi sayısı</span>
       </div>
     </div>
   </section>

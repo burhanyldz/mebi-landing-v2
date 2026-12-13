@@ -28,6 +28,7 @@ const landingModules = [
   './scripts/landing/hero.js?v=20261115-mobile-top-left-v1',
   './scripts/landing/animations.js',
   './scripts/landing/modules-motion.js?v=20261025-module-scroll-stable-v4',
+  './scripts/landing/presence-counter.js?v=20261213-particle-surface-v13',
   './scripts/landing/navigation.js',
   './scripts/landing/sections.js',
   './scripts/landing/discover-modal.js',
