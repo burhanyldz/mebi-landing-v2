@@ -21,7 +21,7 @@ const sharedModules = [
   './scripts/shared/scroll-lock.js',
   './scripts/shared/header.js',
   './scripts/shared/scroll-to-top.js',
-  './scripts/shared/login-modal.js?v=20261125-login-dropdown-v2'
+  './scripts/shared/login-modal.js?v=20261213-accessibility'
 ];
 
 const landingModules = [
@@ -32,7 +32,6 @@ const landingModules = [
   './scripts/landing/sections.js',
   './scripts/landing/discover-modal.js',
   './scripts/landing/video-downloads.js',
-  './scripts/landing/contact-form.js',
   './scripts/landing/testimonials.js?v=20261024-testimonials-marquee-v1'
 ];
 

@@ -10,7 +10,8 @@
   <meta name="robots" content="index, follow">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&amp;family=Rubik:wght@400;500;600;700;800&amp;display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="landing-v2/styles/shared/base.css">
   <link rel="stylesheet" href="landing-v2/styles/shared/buttons.css">
   <link rel="stylesheet" href="landing-v2/styles/shared/header.css">
@@ -29,10 +30,10 @@
   <link rel="stylesheet" href="landing-v2/styles/landing/ai-assistant.css">
   <link rel="stylesheet" href="landing-v2/styles/landing/feedback.css?v=20261024-testimonials-marquee-v1">
   <link rel="stylesheet" href="landing-v2/styles/landing/faq.css">
-  <link rel="stylesheet" href="landing-v2/styles/landing/contact.css">
+  <link rel="stylesheet" href="landing-v2/styles/landing/accessibility.css">
   <link rel="stylesheet" href="landing-v2/styles/landing/discover-modal.css">
   <link rel="icon" type="image/x-icon" href="landing-v2/images/favicon.ico">
-  <script src="landing-v2/global.js?v=20261125-login-dropdown-v3" defer></script>
+  <script src="landing-v2/global.js?v=20261213-accessibility" defer></script>
 </head>
 
 <body oncontextmenu="return false;">
@@ -1092,37 +1093,66 @@
       </div>
     </div>
   </section>
-  <section id="contact" class="contact-section scroll-animate">
+  <section id="engelsiz-mebi" class="accessibility-section" aria-labelledby="engelsiz-mebi-title">
     <div class="container">
       <div class="section-header">
-        <div class="tag">İletişim</div>
-        <h2 class="section-title">Bizimle İletişime Geçin</h2>
-        <p class="section-description">MEBİ hakkında tüm sorularınızı, önerilerinizi ve geri bildirimlerinizi bize
-          iletebilirsiniz. Öğrenciler, öğretmenler ve veliler için destek ekibimiz her zaman hazırdır.</p>
+        <div class="tag">Erişilebilirlik</div>
+        <h2 id="engelsiz-mebi-title" class="section-title">Engelsiz <span class="text-gradient-emphasis">MEBİ</span></h2>
+        <p class="section-description">Her öğrencinin MEBİ’den eşit koşullarda yararlanabilmesi ve kendi hızında
+          öğrenebilmesi için çalışıyoruz. Daha erişilebilir bir MEBİ için görüş ve önerilerinizi bizimle paylaşabilirsiniz.</p>
       </div>
-      <form class="contact-form">
-        <div class="form-group">
-          <label for="email">E-posta<span class="required" aria-hidden="true">*</span></label>
-          <input type="email" id="email" name="email" autocomplete="email" placeholder="mebi@meb.gov.tr" required>
+      <div class="accessibility-feature">
+        <div class="accessibility-content">
+          <fieldset class="accessibility-topics">
+            <legend class="sr-only">Erişilebilirlik geri bildirimi konuları</legend>
+            <label class="accessibility-topic">
+              <input class="sr-only" type="radio" name="accessibility-topic" value="screen-reader" aria-labelledby="accessibility-reader-title"
+                aria-describedby="accessibility-reader-description" checked>
+              <span>
+                <strong id="accessibility-reader-title">Ekran okuyucuyla kullanım</strong>
+                <span id="accessibility-reader-description">Ders başlıklarının, düğmelerin ve bildirimlerin doğru okunması.</span>
+              </span>
+            </label>
+            <label class="accessibility-topic">
+              <input class="sr-only" type="radio" name="accessibility-topic" value="keyboard" aria-labelledby="accessibility-keyboard-title"
+                aria-describedby="accessibility-keyboard-description">
+              <span>
+                <strong id="accessibility-keyboard-title">Klavye ile gezinme</strong>
+                <span id="accessibility-keyboard-description">Menüler, dersler ve oynatıcı kontrolleri arasında fare kullanmadan ilerleme.</span>
+              </span>
+            </label>
+            <label class="accessibility-topic">
+              <input class="sr-only" type="radio" name="accessibility-topic" value="description" aria-labelledby="accessibility-description-title"
+                aria-describedby="accessibility-description-text">
+              <span>
+                <strong id="accessibility-description-title">Görsel içeriklerin betimlenmesi</strong>
+                <span id="accessibility-description-text">Grafik ve görseller için metin açıklamaları, ders videoları için sesli betimleme.</span>
+              </span>
+            </label>
+          </fieldset>
+          <div class="accessibility-contact">
+            <a class="btn btn-secondary btn-md accessibility-email" href="mailto:engelsizmebi@meb.gov.tr">
+              <img src="landing-v2/images/at.svg" alt="" width="16" height="16">
+              <span class="btn-text">engelsizmebi@meb.gov.tr</span>
+            </a>
+            <span class="accessibility-contact-note">
+              <svg aria-hidden="true" width="46" height="34" viewBox="0 0 46 34" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M43 29C32 32 15 28 6 6M6 6l1 11M6 6l10 4"/>
+              </svg>
+              <span>Görüşlerinizi<br>paylaşın</span>
+            </span>
+          </div>
         </div>
-        <div class="form-group">
-          <label for="name">Ad Soyad<span class="required" aria-hidden="true">*</span></label>
-          <input type="text" id="name" name="name" autocomplete="name" placeholder="Adınızı ve soyadınızı yazınız." required>
+        <div class="accessibility-visual">
+          <img class="accessibility-image" data-topic="screen-reader" src="landing-v2/images/engelsiz-mebi-ekran-harfleri-makro.webp"
+            width="1440" height="960" alt="" loading="lazy" decoding="async">
+          <img class="accessibility-image" data-topic="keyboard" src="landing-v2/images/engelsiz-mebi-tab-makro.webp"
+            width="1440" height="960" alt="" loading="lazy" decoding="async">
+          <img class="accessibility-image" data-topic="description" src="landing-v2/images/engelsiz-mebi-sesli-betimleme-makro.webp"
+            width="1440" height="960" alt="" loading="lazy" decoding="async">
         </div>
-        <div class="form-group">
-          <label for="message">Mesaj<span class="required" aria-hidden="true">*</span></label>
-          <textarea id="message" name="message" rows="8" placeholder="Bize iletmek istediğiniz mesajınızı yazınız."
-            required></textarea>
-        </div>
-        <p class="required-notice">*Zorunlu alanlar</p>
-        <div class="form-buttons">
-          <button type="button" class="btn btn-tertiary btn-md clear-btn">Temizle</button>
-          <button type="submit" class="btn btn-primary btn-md submit-btn">
-            <span class="btn-cursor-glow" aria-hidden="true"></span>
-            <span class="btn-text">Gönder</span>
-          </button>
-        </div>
-      </form>
+      </div>
     </div>
   </section>
   </main>
@@ -1186,7 +1216,7 @@
           <div class="footer-column">
             <h3 class="footer-heading">İletişim</h3>
             <ul class="footer-links">
-              <li><a href="mailto:mebi@meb.gov.tr"><img src="landing-v2/images/at.svg" alt="" loading="lazy">
+              <li><a id="contact" href="mailto:mebi@meb.gov.tr"><img src="landing-v2/images/at.svg" alt="" loading="lazy">
                   mebi@meb.gov.tr</a></li>
               <li><a href="tel:03124131576"><img src="landing-v2/images/phone.svg" alt="" loading="lazy"> 0 312 413 15
                   76</a></li>

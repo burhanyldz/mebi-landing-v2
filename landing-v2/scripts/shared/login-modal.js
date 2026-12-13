@@ -78,27 +78,9 @@ onReady(() => {
   if (helpLink) {
     helpLink.addEventListener('click', function (e) {
       e.preventDefault();
-      closeModal({ restoreFocus: false });
-
-      const contactSection = document.getElementById('contact');
-      if (contactSection) {
-        contactSection.classList.add('animate-in');
-        const header = document.querySelector('.site-header-wrapper');
-        const headerHeight = header ? header.offsetHeight : 80;
-        const targetPosition = Math.max(0, contactSection.getBoundingClientRect().top + window.pageYOffset - headerHeight - 20);
-
-        window.scrollTo({
-          top: targetPosition,
-          behavior: 'smooth'
-        });
-
-        setTimeout(() => {
-          const emailInput = document.getElementById('email');
-          if (emailInput) {
-            emailInput.focus({ preventScroll: true });
-          }
-        }, 500);
-      }
+      const helpTarget = document.getElementById(helpLink.hash.slice(1));
+      closeModal({ restoreFocus: !helpTarget });
+      helpTarget?.focus();
     });
   }
 
